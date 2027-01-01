@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hacker News 首页</title>
+    <link>https://news.ycombinator.com/</link>
+    <description>HN front page, rebuilt for Folo (follow.is). 每条包含分数、作者、评论数与原文直达链接。</description>
+    <language>en</language>
+    <ttl>30</ttl>
+    <generator>hn-folo-rss</generator>
+    <lastBuildDate>Fri, 01 Jan 2027 06:25:50 GMT</lastBuildDate>
+    <image>
+      <url>https://news.ycombinator.com/y18.svg</url>
+      <title>Hacker News</title>
+      <link>https://news.ycombinator.com/</link>
+    </image>
+    <item>
+      <title>The Last Shelf – A Project to Decentralize Anna&apos;s Archive</title>
+      <link>https://thelastshelf.org/</link>
+      <guid isPermaLink="false">hn-51137492</guid>
+      <pubDate>Thu, 31 Dec 2026 19:19:02 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137492</comments>
+      <category>thelastshelf.org</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>191</b> points · by <a href="https://news.ycombinator.com/user?id=rzk">rzk</a> · 3 hours ago · <a href="https://news.ycombinator.com/item?id=51137492">💬 30 comments</a></p>
+<p><small>📰 thelastshelf.org</small></p>
+<blockquote><p>🔗 <a href="https://thelastshelf.org/">https://thelastshelf.org/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>River-1-Base: 2.66T-parameter open-weight model</title>
+      <link>https://river.ai/river-1-base</link>
+      <guid isPermaLink="false">hn-51136885</guid>
+      <pubDate>Thu, 31 Dec 2026 18:35:42 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136885</comments>
+      <category>river.ai</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>753</b> points · by <a href="https://news.ycombinator.com/user?id=jasondavies">jasondavies</a> · 11 hours ago · <a href="https://news.ycombinator.com/item?id=51136885">💬 183 comments</a></p>
+<p><small>📰 river.ai</small></p>
+<blockquote><p>🔗 <a href="https://river.ai/river-1-base">https://river.ai/river-1-base</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Squid reveal a different evolutionary route to complex nervous systems</title>
+      <link>https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/</link>
+      <guid isPermaLink="false">hn-51139122</guid>
+      <pubDate>Thu, 31 Dec 2026 21:37:17 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51139122</comments>
+      <category>scitechdaily.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>45</b> points · by <a href="https://news.ycombinator.com/user?id=momentmaker">momentmaker</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51139122">💬 0 comments</a></p>
+<p><small>📰 scitechdaily.com</small></p>
+<blockquote><p>🔗 <a href="https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/">https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>The Joy of Kintsugi</title>
+      <link>https://www.autodidacts.io/the-joy-of-kintsugi/</link>
+      <guid isPermaLink="false">hn-51142878</guid>
+      <pubDate>Fri, 01 Jan 2027 04:28:53 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51142878</comments>
+      <category>autodidacts.io</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>31</b> points · by <a href="https://news.ycombinator.com/user?id=Curiositry">Curiositry</a> · 1 hour ago · <a href="https://news.ycombinator.com/item?id=51142878">💬 4 comments</a></p>
+<p><small>📰 autodidacts.io</small></p>
+<blockquote><p>🔗 <a href="https://www.autodidacts.io/the-joy-of-kintsugi/">https://www.autodidacts.io/the-joy-of-kintsugi/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Bliss lies on the other side of boredom</title>
+      <link>https://www.henrikkarlsson.xyz/p/boredom</link>
+      <guid isPermaLink="false">hn-51136895</guid>
+      <pubDate>Thu, 31 Dec 2026 18:36:08 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136895</comments>
+      <category>henrikkarlsson.xyz</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>48</b> points · by <a href="https://news.ycombinator.com/user?id=saikatsg">saikatsg</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51136895">💬 4 comments</a></p>
+<p><small>📰 henrikkarlsson.xyz</small></p>
+<blockquote><p>🔗 <a href="https://www.henrikkarlsson.xyz/p/boredom">https://www.henrikkarlsson.xyz/p/boredom</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Claude Sift Beacon Evidence</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <guid isPermaLink="false">hn-51134890</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51134890</comments>
+      <category>github.com/davidbellamy</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>801</b> points · by <a href="https://news.ycombinator.com/user?id=saaaaaam">saaaaaam</a> · 14 hours ago · <a href="https://news.ycombinator.com/item?id=51134890">💬 601 comments</a></p>
+<p><small>📰 github.com/davidbellamy</small></p>
+<blockquote><p>🔗 <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">https://github.com/DavidBellamy/claude-sift-beacon-evidence</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>TinyGo on a Macintosh Plus</title>
+      <link>https://dave.cheney.net/tinygo-m68k/</link>
+      <guid isPermaLink="false">hn-51124141</guid>
+      <pubDate>Wed, 30 Dec 2026 20:44:14 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51124141</comments>
+      <category>cheney.net</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>19</b> points · by <a href="https://news.ycombinator.com/user?id=davecheney">davecheney</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51124141">💬 2 comments</a></p>
+<p><small>📰 cheney.net</small></p>
+<blockquote><p>🔗 <a href="https://dave.cheney.net/tinygo-m68k/">https://dave.cheney.net/tinygo-m68k/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Brain scans show children with ADHD fall into 2 opposite neurological profiles</title>
+      <link>https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles</link>
+      <guid isPermaLink="false">hn-51133319</guid>
+      <pubDate>Thu, 31 Dec 2026 14:36:05 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133319</comments>
+      <category>sciencealert.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>51</b> points · by <a href="https://news.ycombinator.com/user?id=downbad_">downbad_</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51133319">💬 19 comments</a></p>
+<p><small>📰 sciencealert.com</small></p>
+<blockquote><p>🔗 <a href="https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles">https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Optimus Gen 3 plays soccer [video]</title>
+      <link>https://www.youtube.com/watch?v=QdqXwaX1sqg</link>
+      <guid isPermaLink="false">hn-51137210</guid>
+      <pubDate>Thu, 31 Dec 2026 19:00:02 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137210</comments>
+      <category>youtube.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>62</b> points · by <a href="https://news.ycombinator.com/user?id=holler">holler</a> · 3 hours ago · <a href="https://news.ycombinator.com/item?id=51137210">💬 50 comments</a></p>
+<p><small>📰 youtube.com</small></p>
+<blockquote><p>🔗 <a href="https://www.youtube.com/watch?v=QdqXwaX1sqg">https://www.youtube.com/watch?v=QdqXwaX1sqg</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Open Problems in History</title>
+      <link>https://historyproblems.com/about</link>
+      <guid isPermaLink="false">hn-51139625</guid>
+      <pubDate>Thu, 31 Dec 2026 22:28:34 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51139625</comments>
+      <category>historyproblems.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>142</b> points · by <a href="https://news.ycombinator.com/user?id=whythismatters">whythismatters</a> · 7 hours ago · <a href="https://news.ycombinator.com/item?id=51139625">💬 41 comments</a></p>
+<p><small>📰 historyproblems.com</small></p>
+<blockquote><p>🔗 <a href="https://historyproblems.com/about">https://historyproblems.com/about</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
+      <link>https://henrygetz.github.io/PhotoBomb3D/</link>
+      <guid isPermaLink="false">hn-51143447</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:27 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143447</comments>
+      <category>henrygetz.github.io</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>4</b> points · by <a href="https://news.ycombinator.com/user?id=photofold3d">photofold3d</a> · 23 minutes ago · <a href="https://news.ycombinator.com/item?id=51143447">💬 0 comments</a></p>
+<p><small>📰 henrygetz.github.io</small></p>
+<blockquote><p>🔗 <a href="https://henrygetz.github.io/PhotoBomb3D/">https://henrygetz.github.io/PhotoBomb3D/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Grok 5</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <guid isPermaLink="false">hn-51138528</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:39 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51138528</comments>
+      <category>spacexsi.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>883</b> points · by <a href="https://news.ycombinator.com/user?id=jdoliner">jdoliner</a> · 9 hours ago · <a href="https://news.ycombinator.com/item?id=51138528">💬 629 comments</a></p>
+<p><small>📰 spacexsi.com</small></p>
+<blockquote><p>🔗 <a href="https://spacexsi.com/news/grok-5">https://spacexsi.com/news/grok-5</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
+      <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+      <guid isPermaLink="false">hn-51139415</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:10 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51139415</comments>
+      <category>science.org</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>174</b> points · by <a href="https://news.ycombinator.com/user?id=EA-3167">EA-3167</a> · 8 hours ago · <a href="https://news.ycombinator.com/item?id=51139415">💬 119 comments</a></p>
+<p><small>📰 science.org</small></p>
+<blockquote><p>🔗 <a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>When Dennis Hopper learned his father faked his death to spy in WWII</title>
+      <link>https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/</link>
+      <guid isPermaLink="false">hn-51130173</guid>
+      <pubDate>Thu, 31 Dec 2026 08:51:18 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130173</comments>
+      <category>faroutmagazine.co.uk</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>23</b> points · by <a href="https://news.ycombinator.com/user?id=thunderbong">thunderbong</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51130173">💬 0 comments</a></p>
+<p><small>📰 faroutmagazine.co.uk</small></p>
+<blockquote><p>🔗 <a href="https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/">https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Keeping SSH keys off my laptop</title>
+      <link>https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</link>
+      <guid isPermaLink="false">hn-51141224</guid>
+      <pubDate>Fri, 01 Jan 2027 01:13:03 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51141224</comments>
+      <category>gavin.carothers.name</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>60</b> points · by <a href="https://news.ycombinator.com/user?id=taubek">taubek</a> · 5 hours ago · <a href="https://news.ycombinator.com/item?id=51141224">💬 15 comments</a></p>
+<p><small>📰 gavin.carothers.name</small></p>
+<blockquote><p>🔗 <a href="https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/">https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Tell HN: Opus 5.5 is aggressively checking licenses</title>
+      <link>https://news.ycombinator.com/item?id=51139671</link>
+      <guid isPermaLink="false">hn-51139671</guid>
+      <pubDate>Thu, 31 Dec 2026 22:33:02 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51139671</comments>
+      
+      <description><![CDATA[<!--render:html-->
+<p><b>450</b> points · by <a href="https://news.ycombinator.com/user?id=matt3210">matt3210</a> · 7 hours ago · <a href="https://news.ycombinator.com/item?id=51139671">💬 335 comments</a></p>
+<blockquote><p>🔗 <a href="https://news.ycombinator.com/item?id=51139671">https://news.ycombinator.com/item?id=51139671</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>The $25B Eigenvector (2006) [pdf]</title>
+      <link>https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf</link>
+      <guid isPermaLink="false">hn-51140829</guid>
+      <pubDate>Fri, 01 Jan 2027 00:33:49 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51140829</comments>
+      <category>rose-hulman.edu</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>84</b> points · by <a href="https://news.ycombinator.com/user?id=jxmorris12">jxmorris12</a> · 5 hours ago · <a href="https://news.ycombinator.com/item?id=51140829">💬 31 comments</a></p>
+<p><small>📰 rose-hulman.edu</small></p>
+<blockquote><p>🔗 <a href="https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf">https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Nice Plaintext Formats</title>
+      <link>https://aartaka.me/plaintext-formats.html</link>
+      <guid isPermaLink="false">hn-51104900</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:35 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51104900</comments>
+      <category>aartaka.me</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>111</b> points · by <a href="https://news.ycombinator.com/user?id=zdw">zdw</a> · 10 hours ago · <a href="https://news.ycombinator.com/item?id=51104900">💬 61 comments</a></p>
+<p><small>📰 aartaka.me</small></p>
+<blockquote><p>🔗 <a href="https://aartaka.me/plaintext-formats.html">https://aartaka.me/plaintext-formats.html</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>FreeBSD Is Ready for 2038</title>
+      <link>https://vivianvoss.net/blog/freebsd-2038</link>
+      <guid isPermaLink="false">hn-51132961</guid>
+      <pubDate>Thu, 31 Dec 2026 14:10:22 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132961</comments>
+      <category>vivianvoss.net</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>28</b> points · by <a href="https://news.ycombinator.com/user?id=Brajeshwar">Brajeshwar</a> · 3 hours ago · <a href="https://news.ycombinator.com/item?id=51132961">💬 17 comments</a></p>
+<p><small>📰 vivianvoss.net</small></p>
+<blockquote><p>🔗 <a href="https://vivianvoss.net/blog/freebsd-2038">https://vivianvoss.net/blog/freebsd-2038</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>The Art of Spying</title>
+      <link>https://engelsbergideas.com/essays/the-art-of-spying/</link>
+      <guid isPermaLink="false">hn-51130998</guid>
+      <pubDate>Thu, 31 Dec 2026 10:40:51 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130998</comments>
+      <category>engelsbergideas.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>18</b> points · by <a href="https://news.ycombinator.com/user?id=jger15">jger15</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51130998">💬 0 comments</a></p>
+<p><small>📰 engelsbergideas.com</small></p>
+<blockquote><p>🔗 <a href="https://engelsbergideas.com/essays/the-art-of-spying/">https://engelsbergideas.com/essays/the-art-of-spying/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Espix: A small Unix-like operating system for the ESP32</title>
+      <link>https://github.com/RoanBrand/espix</link>
+      <guid isPermaLink="false">hn-51128948</guid>
+      <pubDate>Thu, 31 Dec 2026 05:17:39 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51128948</comments>
+      <category>github.com/roanbrand</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>22</b> points · by <a href="https://news.ycombinator.com/user?id=sohkamyung">sohkamyung</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51128948">💬 2 comments</a></p>
+<p><small>📰 github.com/roanbrand</small></p>
+<blockquote><p>🔗 <a href="https://github.com/RoanBrand/espix">https://github.com/RoanBrand/espix</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>1950s television – 6 channels, live streaming</title>
+      <link>https://1950stelevision.com/</link>
+      <guid isPermaLink="false">hn-51081370</guid>
+      <pubDate>Mon, 28 Dec 2026 03:33:53 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51081370</comments>
+      <category>1950stelevision.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>22</b> points · by <a href="https://news.ycombinator.com/user?id=ggm">ggm</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51081370">💬 7 comments</a></p>
+<p><small>📰 1950stelevision.com</small></p>
+<blockquote><p>🔗 <a href="https://1950stelevision.com/">https://1950stelevision.com/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>A new generation of futexes</title>
+      <link>https://lwn.net/Articles/1102988/</link>
+      <guid isPermaLink="false">hn-51129161</guid>
+      <pubDate>Thu, 31 Dec 2026 05:56:41 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129161</comments>
+      <category>lwn.net</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>21</b> points · by <a href="https://news.ycombinator.com/user?id=Georgelemental">Georgelemental</a> · 3 hours ago · <a href="https://news.ycombinator.com/item?id=51129161">💬 0 comments</a></p>
+<p><small>📰 lwn.net</small></p>
+<blockquote><p>🔗 <a href="https://lwn.net/Articles/1102988/">https://lwn.net/Articles/1102988/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Humans will walk on the moon again before HS2 is finished</title>
+      <link>https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</link>
+      <guid isPermaLink="false">hn-51137603</guid>
+      <pubDate>Thu, 31 Dec 2026 19:26:24 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137603</comments>
+      <category>keithbradnam.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>75</b> points · by <a href="https://news.ycombinator.com/user?id=speckx">speckx</a> · 9 hours ago · <a href="https://news.ycombinator.com/item?id=51137603">💬 84 comments</a></p>
+<p><small>📰 keithbradnam.com</small></p>
+<blockquote><p>🔗 <a href="https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished">https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>The Rest Is Noise</title>
+      <link>https://blog.coredump.cx/p/the-rest-is-noise</link>
+      <guid isPermaLink="false">hn-51141353</guid>
+      <pubDate>Fri, 01 Jan 2027 01:23:40 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51141353</comments>
+      <category>coredump.cx</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>20</b> points · by <a href="https://news.ycombinator.com/user?id=todsacerdoti">todsacerdoti</a> · 3 hours ago · <a href="https://news.ycombinator.com/item?id=51141353">💬 3 comments</a></p>
+<p><small>📰 coredump.cx</small></p>
+<blockquote><p>🔗 <a href="https://blog.coredump.cx/p/the-rest-is-noise">https://blog.coredump.cx/p/the-rest-is-noise</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Ask HN: Good alternatives to Claude?</title>
+      <link>https://news.ycombinator.com/item?id=51139409</link>
+      <guid isPermaLink="false">hn-51139409</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:00 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51139409</comments>
+      
+      <description><![CDATA[<!--render:html-->
+<p><b>259</b> points · by <a href="https://news.ycombinator.com/user?id=Michelangelo11">Michelangelo11</a> · 8 hours ago · <a href="https://news.ycombinator.com/item?id=51139409">💬 163 comments</a></p>
+<blockquote><p>🔗 <a href="https://news.ycombinator.com/item?id=51139409">https://news.ycombinator.com/item?id=51139409</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Why you can&apos;t get into big marathons anymore</title>
+      <link>https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/</link>
+      <guid isPermaLink="false">hn-51088841</guid>
+      <pubDate>Mon, 28 Dec 2026 15:13:28 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51088841</comments>
+      <category>cannyrun.com</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>39</b> points · by <a href="https://news.ycombinator.com/user?id=fidrelity">fidrelity</a> · 2 hours ago · <a href="https://news.ycombinator.com/item?id=51088841">💬 90 comments</a></p>
+<p><small>📰 cannyrun.com</small></p>
+<blockquote><p>🔗 <a href="https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/">https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Home Assistant, beyond the light switch</title>
+      <link>https://dr-knz.net/ha/</link>
+      <guid isPermaLink="false">hn-51133521</guid>
+      <pubDate>Thu, 31 Dec 2026 14:51:14 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133521</comments>
+      <category>dr-knz.net</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>148</b> points · by <a href="https://news.ycombinator.com/user?id=knz42">knz42</a> · 15 hours ago · <a href="https://news.ycombinator.com/item?id=51133521">💬 81 comments</a></p>
+<p><small>📰 dr-knz.net</small></p>
+<blockquote><p>🔗 <a href="https://dr-knz.net/ha/">https://dr-knz.net/ha/</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Fil-C Forks</title>
+      <link>https://fil-c.org/forks</link>
+      <guid isPermaLink="false">hn-51139180</guid>
+      <pubDate>Thu, 31 Dec 2026 21:41:33 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51139180</comments>
+      <category>fil-c.org</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>120</b> points · by <a href="https://news.ycombinator.com/user?id=pizlonator">pizlonator</a> · 8 hours ago · <a href="https://news.ycombinator.com/item?id=51139180">💬 4 comments</a></p>
+<p><small>📰 fil-c.org</small></p>
+<blockquote><p>🔗 <a href="https://fil-c.org/forks">https://fil-c.org/forks</a></p></blockquote>]]></description>
+    </item>
+
+    <item>
+      <title>Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
+      <link>https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</link>
+      <guid isPermaLink="false">hn-51139410</guid>
+      <pubDate>Thu, 31 Dec 2026 22:05:00 GMT</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51139410</comments>
+      <category>jonglage.net</category>
+      <description><![CDATA[<!--render:html-->
+<p><b>42</b> points · by <a href="https://news.ycombinator.com/user?id=gregsadetsky">gregsadetsky</a> · 5 hours ago · <a href="https://news.ycombinator.com/item?id=51139410">💬 10 comments</a></p>
+<p><small>📰 jonglage.net</small></p>
+<blockquote><p>🔗 <a href="https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf">https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</a></p></blockquote>]]></description>
+    </item>
+  </channel>
+</rss>

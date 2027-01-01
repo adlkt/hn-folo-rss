@@ -1,0 +1,44 @@
+name: Update HN feed
+
+on:
+  schedule:
+    # 每 30 分钟抓一次(GitHub cron 只保证分钟级, 高峰期可能有几分钟延迟)
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {} # 允许手动触发
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hn-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build feed.xml
+        run: node src/build.mjs
+        env:
+          # 可选: 设置 feed 的公开地址, 会写入 atom:self
+          # FEED_URL: https://<你的用户名>.github.io/hn-folo-rss/feed.xml
+          MAX_ITEMS: "30"
+
+      - name: Commit feed.xml if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml
+          if git diff --cached --quiet; then
+            echo "No changes, skip commit"
+          else
+            git commit -m "update feed $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi

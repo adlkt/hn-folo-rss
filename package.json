@@ -1,0 +1,10 @@
+{
+  "name": "hn-folo-rss",
+  "version": "1.0.0",
+  "description": "Hacker News front page -> RSS feed optimized for Folo (follow.is)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.mjs"
+  }
+}
